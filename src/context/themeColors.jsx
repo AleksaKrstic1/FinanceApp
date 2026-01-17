@@ -1,0 +1,1 @@
+export const lightBackground = "#c7beb6"; 
